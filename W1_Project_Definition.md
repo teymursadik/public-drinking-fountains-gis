@@ -37,17 +37,41 @@ The main objectives are:
 
 ### SDG 6 – Clean Water and Sanitation
 
-This project is mainly related to SDG 6, especially Target 6.1, which aims to provide universal and equitable access to safe and affordable drinking water.
+This project is mainly related to SDG 6,
+especially Target 6.1, which aims to provide
+safe and affordable drinking water for everyone.
 
-The system will support this goal by providing spatial information about public drinking fountains and their reported availability.
+The official indicator 6.1.1 measures the
+proportion of the population using safely
+managed drinking water services.
 
-It can help identify areas where public drinking water facilities may be insufficient. However, the system will not directly measure drinking water quality or the official SDG indicator.
+Our system cannot directly calculate this
+official indicator because the dataset does
+not contain water quality measurements or
+population-level drinking water information.
+
+However, the system can provide supporting
+information through:
+- Available and unavailable fountain counts.
+- Availability percentages in each district.
+- Locations of fountains requiring maintenance.
+- Distance to the nearest available fountain.
 
 ### SDG 11 – Sustainable Cities and Communities
 
-The project is also related to SDG 11, particularly Target 11.7, which focuses on access to safe, inclusive and accessible public spaces.
+The project is also related to SDG 11,
+particularly Target 11.7, which focuses on
+access to safe, inclusive and accessible
+public spaces.
 
-Public drinking fountains are useful facilities in parks, streets and other public areas. Monitoring their locations and availability can support the improvement of urban public facilities.
+The system can support local accessibility
+assessment by showing the distribution of
+public drinking fountains in different areas.
+
+It can provide information about fountain
+availability and the distance to nearby
+facilities. However, it does not directly
+calculate the official SDG indicator 11.7.1.
 
 ## 5. Study Area and Data Sources
 

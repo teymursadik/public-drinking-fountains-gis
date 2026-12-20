@@ -510,7 +510,7 @@ Availability history will be created through dated data imports. The original da
 
 Maintenance and inspection records will be added as part of the proposed system. Artificial records created for testing will be identified as simulated data.
 
-For geographic distance calculations, fountain coordinates will be converted to a suitable projected coordinate reference system so that distances can be calculated in metres.
+For geographic distance calculations, the PostGIS geography data type is used to calculate distances in metres from WGS 84 coordinates (EPSG:4326).
 
 ## 11. Project Limitations
 

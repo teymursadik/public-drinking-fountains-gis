@@ -205,4 +205,20 @@ The 12th arrondissement has the highest number of maintenance and inspection rec
 
 These results are based on artificial records and demonstrate the functionality of the database rather than actual municipal activities.
 
-![Query 5](query_results/Query_05_Maintenance_and_Inspection.png)
+![Query 5](query_results/Query_05_Maintenance_and_Inspection.png)  
+
+## 12. Final Maps
+
+The maps show the spatial distribution and availability of public drinking fountains across Paris based on the imported dataset.
+
+### English Version
+
+![Public Drinking Fountain Availability in Paris](maps/Paris_Drinking_Fountain_Availability_EN.png)
+
+[Download English Map (PDF)](maps/Paris_Drinking_Fountain_Availability_EN.pdf)
+
+### French Version
+
+![Disponibilité des fontaines à boire à Paris](maps/Paris_Drinking_Fountain_Availability_FR.png)
+
+[Download French Map (PDF)](maps/Paris_Drinking_Fountain_Availability_FR.pdf)

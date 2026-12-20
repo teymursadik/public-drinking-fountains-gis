@@ -160,3 +160,49 @@ During W3, the database was implemented using the design prepared in the previou
 The five SQL queries were prepared to examine fountain distribution, availability, geographic distance and maintenance information.
 
 The results show that the proposed database can be used for both spatial analysis and infrastructure management. The maps prepared in QGIS also provide a general overview of fountain availability in Paris.
+
+## 11. Query Results
+
+All five SQL queries were executed in PostgreSQL using pgAdmin.
+
+### Query 1 – Fountain Distribution
+
+The 20th arrondissement has the highest number of drinking fountains with 135 fountains, while the 2nd arrondissement has the lowest number with 8 fountains.
+
+The results show that fountains are not equally distributed across Paris. Population and district area should also be considered when evaluating accessibility.
+
+![Query 1](query_results/Query_01_Fountain_Distribution.png)
+
+### Query 2 – Fountain Availability
+
+The 6th, 10th and 17th arrondissements have an availability rate of 100%.
+
+The 18th arrondissement has the lowest availability rate at 84.62%, with 16 unavailable fountains. This district may require more attention from maintenance teams.
+
+![Query 2](query_results/Query_02_Fountain_Availability.png)
+
+### Query 3 – Unavailable Fountains
+
+The query returned 84 unavailable fountains. Their identification numbers, locations and fountain types can help maintenance teams identify fountains that may require inspection or repair.
+
+![Query 3](query_results/Query_03_Unavailable_Fountains.png)
+
+### Query 4 – Nearest Available Fountains
+
+The nearest available fountain to the Eiffel Tower is located on Rue de l'Université, at a distance of 168.51 metres.
+
+All five fountains are located in the 7th arrondissement and within approximately 257 metres of the selected location.
+
+The calculated distances are geographic distances rather than walking distances.
+
+![Query 4](query_results/Query_04_Nearest_Available_Fountains.png)
+
+### Query 5 – Maintenance and Inspection Statistics
+
+The query returned 200 maintenance records and 200 inspection records across the 20 arrondissements.
+
+The 12th arrondissement has the highest number of maintenance and inspection records (47 each), followed by the 16th arrondissement (38 each).
+
+These results are based on artificial records and demonstrate the functionality of the database rather than actual municipal activities.
+
+![Query 5](query_results/Query_05_Maintenance_and_Inspection.png)
